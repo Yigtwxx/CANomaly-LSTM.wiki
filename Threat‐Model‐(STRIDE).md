@@ -1,0 +1,2 @@
+This threat model evaluates potential security risks within the CAN-Bus communication system using the STRIDE methodology.
+The goal is to identify how different attack vectors can compromise in-vehicle electronic control units (ECUs) and how anomaly detection models (such as LSTM Autoencoders) can mitigate these threats.
